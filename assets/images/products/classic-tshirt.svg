@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Classic cotton T-shirt</title><desc id="desc">Olive green crew neck T-shirt displayed against a warm studio backdrop.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#eee6d8"/><stop offset="1" stop-color="#d9cbb7"/></linearGradient><linearGradient id="tee" x2="1" y2="1"><stop stop-color="#56634b"/><stop offset="1" stop-color="#344133"/></linearGradient><filter id="shadow" x="-.3" y="-.2" width="1.6" height="1.5"><feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#4b3b2a" flood-opacity=".22"/></filter></defs>
+  <rect width="800" height="1000" fill="url(#bg)"/><circle cx="620" cy="190" r="150" fill="#f6f1e7" opacity=".52"/><ellipse cx="407" cy="832" rx="230" ry="38" fill="#4c3927" opacity=".13"/>
+  <g filter="url(#shadow)" transform="translate(80 112)"><path d="M217 116 126 65 24 185l111 91 43-46v475h327V230l43 46 111-91L557 65l-91 51c-23 42-61 64-125 64s-102-22-124-64Z" fill="url(#tee)" stroke="#263329" stroke-width="8" stroke-linejoin="round"/><path d="M217 116c23 42 61 64 124 64s102-22 125-64" fill="none" stroke="#7c896e" stroke-width="10"/><path d="M183 247v424M507 247v424" stroke="#718066" stroke-width="3" opacity=".48"/><path d="M302 118c4 25 17 39 39 39s35-14 39-39" fill="none" stroke="#2b352a" stroke-width="9" stroke-linecap="round"/></g>
+  <text x="55" y="930" fill="#4e493f" font-family="Arial,sans-serif" font-size="22" letter-spacing="5">EVERYDAY ESSENTIALS</text>
+</svg>
