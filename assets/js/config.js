@@ -1,6 +1,6 @@
 /* EDIT THIS FILE FIRST. Everything site-wide comes from here. */
 window.FC = {
-  brand: "FounderChoice",
+  brand: "Founder Choice",
   whatsapp: "916268899194",          // country code + number, digits only (no + or spaces)
   phone: "+91 6268899194",
   email: "info@founderchoice.in",

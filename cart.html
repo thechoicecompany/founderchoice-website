@@ -3,59 +3,105 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Cart | FounderChoice</title>
-<meta name="description" content="Review your cart and send your order to FounderChoice on WhatsApp.">
+<title>Your Cart | Founder Choice</title>
+<meta name="description" content="Review your cart and send your order to Founder Choice on WhatsApp.">
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://founderchoice.in/cart.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="FounderChoice">
-<meta property="og:title" content="Your Cart | FounderChoice">
-<meta property="og:description" content="Review your cart and send your order to FounderChoice on WhatsApp.">
+<meta property="og:site_name" content="Founder Choice">
+<meta property="og:title" content="Your Cart | Founder Choice">
+<meta property="og:description" content="Review your cart and send your order to Founder Choice on WhatsApp.">
 <meta property="og:url" content="https://founderchoice.in/cart.html">
-<meta property="og:image" content="https://founderchoice.in/assets/images/hero/og.jpg">
-<meta name="theme-color" content="#f3eee5">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<meta property="og:image" content="https://founderchoice.in/assets/images/founder-choice-social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Founder Choice logo">
+<meta name="theme-color" content="#0B1526">
+<link rel="icon" href="assets/images/founder-choice-symbol.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css?v=fc-brand-1">
 <script>document.documentElement.className+=" js"</script>
 </head>
 <body data-page="cart">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><div class="wrap bar">
-<a class="logo" href="index.html" aria-label="FounderChoice, home">Founder<span>Choice</span></a>
-<nav id="nav" class="nav" aria-label="Main"><a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
-<a class="cart-link" href="cart.html" aria-label="Cart">Cart <span class="count" data-cart-count hidden>0</span></a>
-<button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
-</div></header>
+<div class="store-notice">
+  <span>Custom branding &amp; bulk orders</span><span class="notice-dot" aria-hidden="true"></span>
+  <a href="contact.html">Talk to us <svg class="corner-arrow" aria-hidden="true" viewBox="0 0 16 16"><path d="M4 12 12 4M4.5 4H12v7.5"/></svg></a>
+</div>
+<header class="store-header">
+  <div class="wrap store-bar">
+    <a class="wordmark" href="index.html" aria-label="Founder Choice home"><picture>
+        <source media="(max-width: 379px)" srcset="assets/images/founder-choice-symbol.svg" width="209" height="152">
+        <img src="assets/images/founder-choice.svg" width="701" height="156" alt="Founder Choice">
+      </picture></a>
+    <nav class="store-nav" id="nav" aria-label="Main">
+      <a href="products.html">Shop all</a>
+      <a href="products.html?cat=Bags%20%26%20Travel">Bags &amp; travel</a>
+      <a href="products.html?cat=Apparel">Apparel</a>
+      <a href="products.html?q=gift%20box">Custom gifting</a>
+    </nav>
+    <div class="store-tools">
+      <details class="header-search">
+        <summary class="tool-icon" aria-label="Search products"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.75" cy="10.75" r="6.75"/><path d="m16 16 4.5 4.5"/></svg></summary>
+        <form class="header-search-form" action="products.html" method="get" role="search" aria-label="Store">
+          <label for="header-query">Search the shop</label>
+          <div class="header-search-row"><input id="header-query" type="search" name="q" placeholder="Try sling bags or gift boxes"><button type="submit">Search</button></div>
+        </form>
+      </details>
+      <a class="store-cart" href="cart.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5.5 7.75h13l1.25 13H4.25l1.25-13Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span class="cart-word">Cart</span><span class="cart-count" data-cart-count hidden>0</span><span class="cart-zero">0</span></a>
+      <button class="nav-toggle tool-icon" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path class="menu-lines" d="M3.5 6.5h17m-17 5.5h17m-17 5.5h17"/><path class="menu-cross" d="m5.5 5.5 13 13m0-13-13 13"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
 <main id="main" class="wrap">
-<section class="page-head"><h1>Your cart</h1></section>
-<div class="empty" id="cartEmpty" hidden><h2>Your cart is empty</h2><p>Add a few products and they will show up here.</p><a class="btn" href="products.html">Browse products</a></div>
+<nav class="shop-crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Cart</span></nav>
+<div class="cart-heading"><h1 class="shop-title">Your cart</h1><a class="shop-link" href="products.html">Continue shopping <span aria-hidden="true">&rarr;</span></a></div>
+<div class="shop-empty" id="cartEmpty" hidden>
+<svg class="empty-bag" aria-hidden="true" viewBox="0 0 48 48"><path d="M11 16h26l2 26H9l2-26Z"/><path d="M17 20V12a7 7 0 0 1 14 0v8"/></svg>
+<h2>Your cart is empty</h2><p>Find something for yourself or start a gift order for your team.</p><a class="btn" href="products.html">Explore the shop <span aria-hidden="true">&rarr;</span></a></div>
 <div class="cart-grid" id="cartWrap" hidden>
-<div><ul class="lines" id="cartList"></ul><div class="total"><span>Total</span><span id="cartTotal"></span></div><button type="button" class="link" id="clearCart">Empty the cart</button></div>
+<section class="cart-items" aria-label="Cart items"><div class="cart-list-head"><h2>Order summary</h2><button type="button" class="shop-link" id="clearCart">Clear cart</button></div>
+<ul class="lines" id="cartList"></ul><div class="total"><span id="cartTotalLabel">Total</span><strong id="cartTotal"></strong></div></section>
 <form class="form" id="orderForm" novalidate>
 <h2>Delivery details</h2>
-<div class="field"><label for="c-name">Full name</label><input id="c-name" autocomplete="name" aria-describedby="c-name-err"><span class="err" id="c-name-err" role="alert"></span></div>
-<div class="field"><label for="c-phone">Phone number</label><input id="c-phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="c-phone-hint c-phone-err"><span class="hint" id="c-phone-hint">We will message you on this number.</span><span class="err" id="c-phone-err" role="alert"></span></div>
-<div class="field"><label for="c-address">Delivery address</label><textarea id="c-address" autocomplete="street-address" aria-describedby="c-address-err"></textarea><span class="err" id="c-address-err" role="alert"></span></div>
+<div class="field"><label for="c-name">Full name</label><input id="c-name" autocomplete="name" required aria-describedby="c-name-err"><span class="err" id="c-name-err" role="alert"></span></div>
+<div class="field"><label for="c-phone">Phone number</label><input id="c-phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="c-phone-hint c-phone-err"><span class="hint" id="c-phone-hint">We’ll use this number to confirm your order.</span><span class="err" id="c-phone-err" role="alert"></span></div>
+<div class="field"><label for="c-address">Delivery address</label><textarea id="c-address" autocomplete="street-address" required aria-describedby="c-address-err"></textarea><span class="err" id="c-address-err" role="alert"></span></div>
 <div class="field"><label for="c-note">Note (optional)</label><input id="c-note"></div>
-<button type="submit" class="btn btn-accent"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.3c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>Send order on WhatsApp</button>
-<p class="note">This opens WhatsApp with your order filled in. Nothing is charged here. We confirm the final price and payment on chat.</p>
+<button type="submit" class="btn btn-accent"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.3c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg><span id="orderAction">Send order on WhatsApp</span></button>
+<p class="order-note">Your order opens in WhatsApp. We’ll confirm stock, the final price and delivery before payment.</p>
 </form>
 </div>
+<noscript><p>Enable JavaScript to view your cart, or <a href="contact.html">contact us</a> to place an order.</p></noscript>
 </main>
-<footer class="site-footer"><div class="wrap">
-<div class="foot">
-<div><a class="logo" href="index.html">Founder<span>Choice</span></a><p>T-shirts for your team, backpacks for the commute and trolley bags for business travel.</p></div>
-<nav aria-label="Footer shopping"><h2>Shop</h2><ul><li><a href="products.html">All products</a></li><li><a href="products.html?cat=Apparel">Apparel</a></li><li><a href="products.html?cat=Bags%20%26%20Travel">Bags &amp; travel</a></li><li><a href="cart.html">Your cart</a></li></ul></nav>
-<div><h2>Ordering help</h2><ul><li><a href="about.html">About FounderChoice</a></li><li><a href="contact.html">Order enquiries</a></li></ul><p>For a team order, share your quantity, delivery city and required date.</p></div>
-<div><h2>Talk to us</h2><ul><li><a data-wa-link href="https://wa.me/916268899194">Message on WhatsApp</a></li><li><a data-fc-tel href="tel:+916268899194">+91 6268899194</a></li><li><a data-fc-mail href="mailto:info@founderchoice.in">info@founderchoice.in</a></li></ul></div>
-</div>
-<p class="legal">&copy; <span data-year>2026</span> FounderChoice. We confirm stock, price and delivery before payment.</p>
-</div></footer>
-<script src="assets/js/config.js"></script>
-<script src="assets/js/products.js"></script>
-<script src="assets/js/cart.js"></script>
-<script src="assets/js/main.js"></script>
+<footer class="store-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="wordmark" href="index.html" aria-label="Founder Choice home"><img src="assets/images/founder-choice-reverse.svg" width="701" height="156" alt="Founder Choice"></a>
+        <p>Everyday essentials and custom gifts for the people you work with.</p>
+      </div>
+      <nav aria-label="Footer shopping">
+        <h2>Shop</h2>
+        <ul><li><a href="products.html">All products</a></li><li><a href="products.html?cat=Bags%20%26%20Travel">Bags &amp; travel</a></li><li><a href="products.html?cat=Apparel">Apparel</a></li><li><a href="products.html?q=gift%20box">Custom gifting</a></li></ul>
+      </nav>
+      <nav aria-label="Customer service">
+        <h2>Customer care</h2>
+        <ul><li><a href="about.html">About Founder Choice</a></li><li><a href="contact.html">Order enquiries</a></li><li><a href="cart.html">Your cart</a></li></ul>
+      </nav>
+      <div>
+        <h2>Get in touch</h2>
+        <ul><li><a data-wa-link href="https://wa.me/916268899194">Message on WhatsApp <svg class="corner-arrow" aria-hidden="true" viewBox="0 0 16 16"><path d="M4 12 12 4M4.5 4H12v7.5"/></svg></a></li><li><a data-fc-tel href="tel:+916268899194">+91 6268899194</a></li><li><a data-fc-mail href="mailto:info@founderchoice.in">info@founderchoice.in</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-base"><span>&copy; <span data-year>2026</span> Founder Choice</span><span>India &middot; INR (&#8377;)</span></div>
+  </div>
+</footer>
+<script src="assets/js/config.js?v=fc-brand-1"></script>
+<script src="assets/js/products.js?v=store-2"></script>
+<script src="assets/js/cart.js?v=store-2"></script>
+<script src="assets/js/main.js?v=store-2"></script>
 </body>
 </html>
